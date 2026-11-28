@@ -1,0 +1,4 @@
+kanabot/build/
+kanabot/.dep/
+kanabot/*.drmlgunit
+*.raw
