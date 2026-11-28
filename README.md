@@ -1,6 +1,7 @@
 # Kanabot
 
-KORG drumlogue用の日本語ロボット音声音源です。104音のかなをLPC方式で合成し、本体のシーケンサーや外部MIDI鍵盤でフレーズを作れます。容量は約210 KBです。
+KORG drumlogue用の日本語ロボット音声音源です（104音のかなをLPC方式合成）。
+本体のシーケンサーや外部MIDI鍵盤でフレーズを作れます。
 
 [最新版をダウンロード](https://github.com/ufotone/Kanabot/releases/latest)
 
@@ -52,8 +53,5 @@ CCを使う場合はGLOBALのMIDI RX CCをONにして、MULTIパートのチャ�
 | 18 | 0 / 127 | KEY BANKを1 / 2に切り替えます。 |
 | 19 | 0 / 127 | RISEを0 / 12半音にします。中間値は本体で確認してください。 |
 
-## 確認状況
-
-ビルド、全104音のMIDI／ノブ発音、RISEの0～12半音をソフトウェア上で確認しています。実機での音色、MOTION再生、CC切替は未確認です。
 
 [ソースのビルド方法](BUILD.md)
