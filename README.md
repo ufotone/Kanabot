@@ -7,7 +7,7 @@ KORG drumlogue用の日本語ロボット音声音源です（104音のかなを
 
 ## 導入
 
-1. Releasesから kanabot-v0.1.0.drmlgunit をダウンロードします。
+1. Releasesから kanabot.drmlgunit をダウンロードします。
 2. drumlogueの電源を切り、TO HOST（USB B）とPCをUSBケーブルで接続します。
 3. RECを押しながら電源を入れ、USBストレージモードで起動します。
 4. 表示されたドライブの Units/Synths/ にファイルをコピーします。
