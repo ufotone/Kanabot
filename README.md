@@ -1,3 +1,5 @@
+![KANABOT for KORG drumlogue](docs/kanabot-banner.png)
+
 # Kanabot
 
 KORG drumlogue用の日本語ロボット音声音源です（104音のかなをLPC方式合成）。
