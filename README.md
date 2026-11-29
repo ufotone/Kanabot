@@ -2,6 +2,8 @@
 
 # Kanabot
 
+日本語 | [English](README_EN.md)
+
 KORG drumlogue用の日本語ロボット音声音源です（104音のかなをLPC方式合成）。
 本体のシーケンサーや外部MIDI鍵盤でフレーズを作れます。
 
