@@ -28,6 +28,14 @@ Kanabot is a Japanese robot voice synthesizer for the KORG drumlogue, with 104 k
 
 Sounds play as one-shots. Releasing a key early lets the sound finish. Triggering another sound switches playback to that sound.
 
+## Kana order
+
+KANA selection and MIDI keys follow this order.
+
+- Basic kana in gojuon order, followed by NN — A, KA, SA, TA, NA, HA, MA, YA, RA, then WA, WO, NN. Each full row follows A, I, U, E, O. The YA row contains YA, YU, YO.
+- Voiced and semi-voiced rows — GA, ZA, DA, BA, PA.
+- Contracted sounds — KYA, GYA, SHA, JA, CHA, NYA, HYA, BYA, PYA, MYA, RYA. Each row follows the YA, YU, YO vowel order.
+
 ## Using the built-in sequencer
 
 Set INPUT to KNOB and add trigger steps to the USER part. In MOTION edit mode, hold a step button and turn the leftmost knob below the display to select the kana for that step.
